@@ -11,5 +11,5 @@
     "depends": ["shopinvader_product"],
     "data": ["views/product_category.xml", "views/product_template.xml"],
     "development_status": "Alpha",
-    "installable": True,
+    "installable": False,
 }

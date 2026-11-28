@@ -16,5 +16,5 @@
         "base_url",
         "shopinvader_product",
     ],
-    "installable": True,
+    "installable": False,
 }
