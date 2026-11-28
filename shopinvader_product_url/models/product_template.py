@@ -6,7 +6,7 @@ from odoo import models
 
 
 class ProductTemplate(models.Model):
-    _inherit = ["product.template", "abstract.url"]
+    _inherit = ["product.template", "abstract.url"]  # noqa: RUF012
     _name = "product.template"
 
     def _get_keyword_fields(self):

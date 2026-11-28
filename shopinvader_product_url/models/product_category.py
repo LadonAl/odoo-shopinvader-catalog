@@ -6,7 +6,7 @@ from odoo import fields, models
 
 
 class ProductCategory(models.Model):
-    _inherit = ["product.category", "abstract.url"]
+    _inherit = ["product.category", "abstract.url"]  # noqa: RUF012
     _name = "product.category"
 
     url_need_refresh = fields.Boolean(recursive=True)
@@ -22,7 +22,7 @@ class ProductCategory(models.Model):
         if self.parent_id:
             parent_url = self.parent_id._get_main_url(referential, lang)
             if parent_url:
-                return "/".join([parent_url.key, url_key])
+                return f"{parent_url.key}/{url_key}"
         return url_key
 
     def _compute_url_need_refresh_depends(self):

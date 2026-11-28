@@ -22,7 +22,7 @@ class ShortProductCategory(BaseShortProductCategory, extends=True):
 
 
 class ProductCategory(BaseProductCategory, extends=True):
-    redirect_url_key: list[str] = []
+    redirect_url_key: list[str] = []  # noqa: RUF012
 
     @classmethod
     def from_product_category(cls, odoo_rec):
