@@ -2,17 +2,53 @@
 # @author Benoît GUILLOT <benoit.guillot@akretion.com>
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo.tests import TransactionCase
+from odoo import Command
+
+from odoo.addons.base.tests.common import BaseCommon
 
 
-class ProductCase(TransactionCase):
+class ProductCase(BaseCommon):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.template = cls.env.ref("shopinvader_product.product_template_chair_vortex")
-        cls.variant = cls.env.ref(
-            "shopinvader_product.product_product_chair_vortex_white"
+        # same records as the demo data of the module, which is not loaded in tests
+        categ_furniture = cls.env["product.category"].create({"name": "Meuble"})
+        categ_living = cls.env["product.category"].create(
+            {"name": "Salon", "parent_id": categ_furniture.id}
         )
+        categ_chair = cls.env["product.category"].create(
+            {"name": "Chaise", "parent_id": categ_living.id}
+        )
+        color = cls.env["product.attribute"].create({"name": "Color"})
+        blue, white = cls.env["product.attribute.value"].create(
+            [
+                {"name": "blue", "attribute_id": color.id},
+                {"name": "white", "attribute_id": color.id},
+            ]
+        )
+        cls.template = cls.env["product.template"].create(
+            {
+                "name": "Vortex Side Chair",
+                "categ_id": categ_chair.id,
+                "list_price": 50.99,
+                "standard_price": 50.99,
+                "type": "consu",
+                "attribute_line_ids": [
+                    Command.create(
+                        {
+                            "attribute_id": color.id,
+                            "value_ids": [Command.set([white.id, blue.id])],
+                        }
+                    )
+                ],
+            }
+        )
+        variants = cls.template.product_variant_ids
+        cls.variant = variants.filtered(lambda v: v.attribute_value_ids == blue)
+        cls.variant.default_code = "VORCHAIR-001"
+        variants.filtered(
+            lambda v: v.attribute_value_ids == white
+        ).default_code = "VORCHAIR-002"
 
     def test_product_shopinvader_categories(self):
         self.assertEqual(len(self.variant.shopinvader_categ_ids), 3)
