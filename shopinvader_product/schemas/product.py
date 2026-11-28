@@ -23,9 +23,9 @@ class ProductProduct(StrictExtendableBaseModel):
     name: str | None = None
     short_name: str | None = None
     variant_count: int = 0
-    categories: list[ShortProductCategory] = []
+    categories: list[ShortProductCategory] = []  # noqa: RUF012
     sku: str | None = None
-    variant_attributes: dict[str, Any] = {}
+    variant_attributes: dict[str, Any] = {}  # noqa: RUF012
 
     @classmethod
     def from_product_product(cls, odoo_rec):

@@ -39,3 +39,13 @@ class TestShopinvaderCategory(TestShopinvaderCategoryBase):
         self.assertEqual(len(res["childs"]), 1)
         self.assertEqual(res["childs"][0]["name"], "Category Level 2")
         self.assertEqual(res["childs"][0]["childs"][0]["name"], "Category Level 3")
+
+    def test_category_name_translated(self):
+        # category names are translatable in core, no extra module needed
+        self.env["res.lang"]._activate_lang("fr_FR")
+        self.cat_level1.with_context(lang="fr_FR").name = "Niveau 1"
+        category = self.cat_level1.with_context(lang="fr_FR")
+        res = ProductCategory.from_product_category(category).model_dump()
+        self.assertEqual(res["name"], "Niveau 1")
+        res = ProductCategory.from_product_category(self.cat_level1).model_dump()
+        self.assertEqual(res["name"], "Category Level 1")
