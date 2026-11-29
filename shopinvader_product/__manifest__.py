@@ -4,7 +4,7 @@
 {
     "name": "Shopinvader Product",
     "summary": "Adds shopinvader product fields and schemas",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "ACSONE SA/NV",
     "website": "https://github.com/shopinvader/odoo-shopinvader-catalog",
@@ -13,7 +13,6 @@
         "product",
         "pydantic",
         "extendable",
-        "product_category_name_translatable",
     ],
     "data": [
         "views/product_category.xml",
@@ -27,5 +26,4 @@
     "external_dependencies": {
         "python": ["extendable_pydantic>=1.2.0", "pydantic>=2.0.0", "unidecode"]
     },
-    "installable": False,
 }

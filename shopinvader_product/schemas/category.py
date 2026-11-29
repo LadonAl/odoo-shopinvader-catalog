@@ -11,7 +11,7 @@ class ShortProductCategory(StrictExtendableBaseModel):
     name: str
     level: int
     parent: ShortProductCategory | None = None
-    childs: list[ShortProductCategory] = []
+    childs: list[ShortProductCategory] = []  # noqa: RUF012
 
     @classmethod
     def _get_parent(cls, odoo_rec):

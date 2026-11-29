@@ -27,7 +27,7 @@ class ProductProduct(models.Model):
 
     def _compute_variant_attributes(self):
         for record in self:
-            variant_attributes = dict()
+            variant_attributes = {}
             for att_value in record.attribute_value_ids:
                 sanitized_key = sanitize_attr_name(att_value.attribute_id)
                 variant_attributes[sanitized_key] = att_value.name
