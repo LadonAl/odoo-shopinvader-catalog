@@ -1,5 +1,5 @@
 odoo-test-helper
-odoo-addon-extendable @ git+https://github.com/LadonAl/rest-framework.git@19.0-mig-extendable#subdirectory=extendable
-odoo-addon-product_category_name_translatable @ git+https://github.com/LadonAl/product-attribute.git@19.0-mig-product_category_name_translatable#subdirectory=product_category_name_translatable
-odoo-addon-pydantic @ git+https://github.com/LadonAl/rest-framework.git@19.0-mig-pydantic#subdirectory=pydantic
-odoo-addon-base_url @ git+https://github.com/LadonAl/server-tools.git@19.0-mig-base_url#subdirectory=base_url
+odoo-addon-extendable @ git+https://github.com/LadonAl/rest-framework.git@19.0#subdirectory=extendable
+odoo-addon-product_category_name_translatable @ git+https://github.com/LadonAl/product-attribute.git@19.0#subdirectory=product_category_name_translatable
+odoo-addon-pydantic @ git+https://github.com/LadonAl/rest-framework.git@19.0#subdirectory=pydantic
+odoo-addon-base_url @ git+https://github.com/LadonAl/server-tools.git@19.0#subdirectory=base_url
