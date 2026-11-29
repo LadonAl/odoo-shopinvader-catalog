@@ -8,7 +8,7 @@ from odoo.addons.shopinvader_product.schemas.product import (
 
 class ProductProduct(BaseProductProduct, extends=True):
     url_key: str | None = None
-    redirect_url_key: list[str] = []
+    redirect_url_key: list[str] = []  # noqa: RUF012
 
     @classmethod
     def from_product_product(cls, odoo_rec):
