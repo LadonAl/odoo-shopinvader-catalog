@@ -6,7 +6,7 @@
 {
     "name": "Shopinvader product url",
     "summary": "Generate url for product and category",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "development_status": "Alpha",
     "category": "Shopinvader",
     "website": "https://github.com/shopinvader/odoo-shopinvader-catalog",
@@ -16,5 +16,4 @@
         "base_url",
         "shopinvader_product",
     ],
-    "installable": False,
 }
