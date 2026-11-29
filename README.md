@@ -21,15 +21,8 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[shopinvader_multi_category](shopinvader_multi_category/) | 18.0.1.0.0 |  | Shopinvader Many Categories
-[shopinvader_product](shopinvader_product/) | 18.0.1.1.0 |  | Adds shopinvader product fields and schemas
-[shopinvader_product_attribute_set](shopinvader_product_attribute_set/) | 18.0.1.0.0 |  | Expose all PIM' Attribute sets with Shopinvader
-[shopinvader_product_brand](shopinvader_product_brand/) | 18.0.1.0.0 |  | Shopinvader product Brand
-[shopinvader_product_description](shopinvader_product_description/) | 18.0.1.0.0 |  | Description fields for Shopinvader
-[shopinvader_product_hierarchical_category](shopinvader_product_hierarchical_category/) | 18.0.1.0.0 |  | Add the hierarchicalCategories field in the product index required for faceting
-[shopinvader_product_sale_packaging](shopinvader_product_sale_packaging/) | 18.0.1.0.0 |  | Shopinvader Product Sale Packaging
-[shopinvader_product_seo](shopinvader_product_seo/) | 18.0.1.0.0 |  | SEO fields for Shopinvader
-[shopinvader_product_url](shopinvader_product_url/) | 18.0.1.0.0 |  | Generate url for product and category
+[shopinvader_product](shopinvader_product/) | 20.0.1.0.0 |  | Adds shopinvader product fields and schemas
+[shopinvader_product_url](shopinvader_product_url/) | 20.0.1.0.0 |  | Generate url for product and category
 
 
 Unported addons
@@ -37,7 +30,14 @@ Unported addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [shopinvader_base_url](shopinvader_base_url/) | 16.0.1.0.3 (unported) |  | keep history of url for products & categories
+[shopinvader_multi_category](shopinvader_multi_category/) | 18.0.1.0.0 (unported) |  | Shopinvader Many Categories
+[shopinvader_product_attribute_set](shopinvader_product_attribute_set/) | 18.0.1.0.0 (unported) |  | Expose all PIM' Attribute sets with Shopinvader
+[shopinvader_product_brand](shopinvader_product_brand/) | 18.0.1.0.0 (unported) |  | Shopinvader product Brand
 [shopinvader_product_brand_tag](shopinvader_product_brand_tag/) | 16.0.1.0.1 (unported) |  | Index Product Brand Tags in Shopinvader
+[shopinvader_product_description](shopinvader_product_description/) | 18.0.1.0.0 (unported) |  | Description fields for Shopinvader
+[shopinvader_product_hierarchical_category](shopinvader_product_hierarchical_category/) | 18.0.1.0.0 (unported) |  | Add the hierarchicalCategories field in the product index required for faceting
+[shopinvader_product_sale_packaging](shopinvader_product_sale_packaging/) | 18.0.1.0.0 (unported) |  | Shopinvader Product Sale Packaging
+[shopinvader_product_seo](shopinvader_product_seo/) | 18.0.1.0.0 (unported) |  | SEO fields for Shopinvader
 
 [//]: # (end addons)
 
